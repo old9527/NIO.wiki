@@ -8,8 +8,8 @@ TCP/IP 指传输控制协议/网际协议(Transmission Control Protocol / Inter
 (@see OSI七层网络模型
 
 @see http://www.cnblogs.com/music000/archive/2008/09/01/1281072.html)
-
-　┌────────┐┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐
+`
+　　┌────────┐┌─┬─┬─┬─┬─┬─┬─┬─┬─┬─┬─┐
 　　│　　　　　　　　││Ｄ│Ｆ│Ｗ│Ｆ│Ｈ│Ｇ│Ｔ│Ｉ│Ｓ│Ｕ│　│
 　　│　　　　　　　　││Ｎ│Ｉ│Ｈ│Ｔ│Ｔ│Ｏ│Ｅ│Ｒ│Ｍ│Ｓ│其│
 　　│第四层，应用层　││Ｓ│Ｎ│Ｏ│Ｐ│Ｔ│Ｐ│Ｌ│Ｃ│Ｔ│Ｅ│　│
@@ -29,6 +29,9 @@ TCP/IP 指传输控制协议/网际协议(Transmission Control Protocol / Inter
 　　│第一层，链路层││ＡＲＰ／ＲＡＲＰ　│　　　　其它　　　　　│
 　　└────────┘└─────────┴───────────┘
 　　　　　　 TCP/IP四层参考模型
+
+ 
+　`
 
 <img src="https://raw.githubusercontent.com/old9527/NIO/master/images4tcpip/image1.png" width="350" height="248" />
 
